@@ -1,16 +1,33 @@
-# fashion_ecom
+# E-commerce Flutter App
 
-A new Flutter project.
+<p align="center">
+  <img src="https://d1uxiwmpc9j4yg.cloudfront.net/images/all/flutter5786_1687632217.jpeg" width="300" alt="Flutter Logo"/>
+</p>
 
-## Getting Started
+## 🚀 Getting Started
 
-This project is a starting point for a Flutter application.
+### 1. Clone the repository
+```bash
+git clone https://github.com/sembunly/Ecom-Flutter-App.git
+```
 
-A few resources to get you started if this is your first Flutter project:
+### 2. Navigate to project folder
+```bash
+cd Ecom-Flutter-App
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### 3. Install dependencies
+```bash
+flutter pub get
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 4. Run the app
+```bash
+flutter run
+```
+
+### Requirements
+- Flutter SDK installed
+- Dart SDK (included with Flutter)
+- Android Studio or VS Code
+- Emulator or physical device
